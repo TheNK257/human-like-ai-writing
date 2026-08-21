@@ -3,7 +3,7 @@
 > **Eliminate the mechanical, clichéd, and grandiose stylistic tells of LLMs (Claude, ChatGPT, Gemini, Copilot) to produce natural, high-quality, human-authored prose.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Compatible With Claude, ChatGPT, Cursor](https://img.shields.io/badge/Compatible%20with-Claude%20%7C%20ChatGPT%20%7C%20Cursor%20%7C%20Agents-green.svg)](#quick-start)
+[![Compatible With Claude, Gemini, ChatGPT, Cursor](https://img.shields.io/badge/Compatible%20with-Claude%20%7C%20ChatGPT%20%7C%20Cursor%20%7C%20Agents-green.svg)](#quick-start)
 
 ---
 
