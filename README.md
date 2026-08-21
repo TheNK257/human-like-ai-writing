@@ -1,31 +1,31 @@
-# ✍️ Human-Like AI Writing Directives
+# Human-Like AI Writing Directives
 
-> **Eliminate the mechanical, clichéd, and grandiose stylistic tells of LLMs (Claude, ChatGPT, Gemini, Copilot) to produce natural, high-quality, human-authored prose.**
+> **Eliminate the mechanical, clichéd, and grandiose stylistic tells of LLMs (Claude, Gemini, ChatGPT, Cursor, Copilot) to produce natural, high-quality, human-authored prose.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Compatible With Claude, Gemini, ChatGPT, Cursor](https://img.shields.io/badge/Compatible%20with-Claude%20%7C%20ChatGPT%20%7C%20Cursor%20%7C%20Agents-green.svg)](#quick-start)
+[![Compatible With Claude, Gemini, ChatGPT, Cursor](https://img.shields.io/badge/Compatible%20with-Claude%20%7C%20Gemini%20%7C%20ChatGPT%20%7C%20Cursor%20%7C%20Agents-blue.svg)](#quick-start)
 
 ---
 
-## 🎯 The Problem
+## Overview
 
-Large Language Models defaults often suffer from recognizable "AI writing" tells:
+Large Language Model defaults frequently exhibit recognizable "AI writing" patterns:
 - **Negative Parallelism**: *"It's not just a tool — it's a revolution."*
 - **Dramatic Countdowns**: *"Not today. Not tomorrow. Just now."*
-- **AI Buzzword Binge**: *"A rich tapestry in a rapidly shifting landscape..."*
-- **Staccato Fragment Paragraphs**: Chopping basic ideas into 1-sentence paragraphs for manufactured drama.
+- **Buzzword Overuse**: *"A rich tapestry in a rapidly shifting landscape..."*
+- **Staccato Fragment Paragraphs**: Chopping simple thoughts into single-sentence paragraphs for artificial drama.
 - **Rhetorical Q&A**: *"The result? Devastating."*
-- **Trailing `-ing` clauses**: *"...underscoring its critical importance."*
+- **Trailing Participial Clauses**: *"...underscoring its critical importance."*
 
-This repository provides **drop-in instructions, prompts, and agent skills** to strip out these habits and force AI models to write like a seasoned human editor.
+This repository provides **drop-in instructions, prompts, and agent skills** to eliminate these habits and produce clean, authentic prose.
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
-Choose your platform:
+Choose your environment:
 
-| Platform | Instructions |
+| Platform | Location & Instructions |
 | :--- | :--- |
 | **Claude Projects / Custom Instructions** | Copy from [`prompts/claude-project-instructions.md`](prompts/claude-project-instructions.md) into Project Instructions |
 | **ChatGPT** | Paste content from [`prompts/chatgpt-custom-instructions.md`](prompts/chatgpt-custom-instructions.md) into *Custom Instructions* |
@@ -35,42 +35,42 @@ Choose your platform:
 
 ---
 
-## 📋 The Rules at a Glance
+## Rules and Constraints
 
 ### 1. Sentence Structure Constraints
-- 🚫 **No Negative Parallelism:** Never use *"It's not X — it's Y"* to manufacture surprise. State points directly.
-- 🚫 **No Dramatic Countdowns:** Ban *"Not X. Not Y. Just Z."*
-- 🚫 **No False Ranges:** Only use *"From X to Y"* if X and Y form a genuine measurable spectrum.
-- 🚫 **No Rhetorical Q&A:** Ban the *"The problem? Latency."* structure.
-- 🚫 **No Superficial Participles:** Remove trailing *"...highlighting its importance"* or *"...underscoring the need"*.
-- 🚫 **Limit Anaphora & Tricolons:** Avoid repeating identical sentence starters or overusing the "rule of three".
+- **No Negative Parallelism:** Never use *"It's not X — it's Y"* to manufacture surprise. State points directly.
+- **No Dramatic Countdowns:** Ban *"Not X. Not Y. Just Z."*
+- **No False Ranges:** Only use *"From X to Y"* if X and Y form a genuine, measurable spectrum.
+- **No Rhetorical Q&A:** Ban the *"The problem? Latency."* structure.
+- **No Superficial Participles:** Remove trailing *"...highlighting its importance"* or *"...underscoring the need"*.
+- **Limit Anaphora & Tricolons:** Avoid repeating identical sentence openings or overusing the "rule of three".
 
 ### 2. Tone & Vocabulary Constraints
-- 🚫 **No Grandiose Stakes Inflation:** Don't describe minor product updates as world-historic shifts.
-- 🚫 **Banned Words:** `Tapestry`, `Landscape`, `Delve`, `Testament`, `Crucial`, `Imperative`, `Beacon`, `Catalyst`, `Unleash`, `Nuanced`.
-- 🚫 **No Patronizing Analogies:** Ban *"Think of it as..."* or *"It's like a..."*.
-- 🚫 **No Manufactured Obviousness:** Ban *"The truth is simple,"* *"The reality is..."*.
-- 🚫 **No Vague Sources:** Never cite nameless *"experts"* or *"observers"*.
+- **No Grandiose Stakes Inflation:** Calibrate tone to reality. Avoid treating routine updates as epochal milestones.
+- **Banned Words:** `Tapestry`, `Landscape`, `Delve`, `Testament`, `Crucial`, `Imperative`, `Beacon`, `Catalyst`, `Unleash`, `Nuanced`.
+- **No Patronizing Analogies:** Ban *"Think of it as..."* or *"It's like a..."*.
+- **No Manufactured Obviousness:** Ban *"The truth is simple,"* *"The reality is..."*.
+- **No Vague Sources:** Never cite nameless *"experts"* or *"observers"*.
 
 ### 3. Paragraph & Layout Constraints
-- 🚫 **No Disguised Listicles:** Don't turn bullet points into fake paragraphs (*"The first... The second..."*).
-- 🚫 **No Fake Punchy Fragments:** Write real, cohesive, multi-sentence paragraphs instead of 1-line dramatic fragments.
-- 🚫 **Zero Emojis:** Rely on vocabulary, not pictograms.
-- 🚫 **No Filler Transitions:** Ban *"It's worth noting,"* *"Importantly,"* *"Interestingly,"* *"Here's the kicker."*
+- **No Disguised Listicles:** Do not disguise bullet points as paragraphs by starting them with *"The first... The second..."*.
+- **No Fragment Paragraphs:** Write coherent, multi-sentence paragraphs instead of single-line dramatic fragments.
+- **Zero Emojis:** Rely entirely on precise vocabulary rather than pictograms.
+- **No Filler Transitions:** Ban *"It's worth noting,"* *"Importantly,"* *"Interestingly,"* *"Here's the kicker."*
 
 ---
 
-## 🔍 Before & After Comparison
+## Before & After Comparisons
 
-| ❌ Default AI Prose | ✅ With Human-Like Directives |
+| Standard AI Output | Directives Applied |
 | :--- | :--- |
 | *In today’s rapidly evolving digital landscape, optimization is not just a feature—it’s an imperative. The challenge? Latency creep. Our team tackled this crucial milestone, unleashing a tapestry of microservices.* | *Version 2.4 reduces query latency by 35% through connection pooling and index caching, preventing connection exhaustion during traffic spikes.* |
 
-👉 See more in [`examples/before_and_after.md`](examples/before_and_after.md).
+See more examples in [`examples/before_and_after.md`](examples/before_and_after.md).
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```
 ├── README.md                              # Main overview and documentation
@@ -90,17 +90,16 @@ Choose your platform:
 
 ---
 
-## 🙌 Credits & Inspiration
+## Credits & Inspiration
 
-This skill and directive set was inspired by [this post on Instagram](https://www.instagram.com/p/DV-LpIJlOzo/?img_index=1). Huge thanks to the original creator for articulating these core writing constraints!
+This directive set was inspired by [this Instagram post](https://www.instagram.com/p/DV-LpIJlOzo/?img_index=1).
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
-Contributions, additional banned patterns, and platform adapters are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
+Contributions, additional banned patterns, and platform adapters are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
 
-## 📄 License
+## License
 
 This project is licensed under the [MIT License](LICENSE).
-
