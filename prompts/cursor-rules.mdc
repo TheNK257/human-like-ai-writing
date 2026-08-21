@@ -1,0 +1,14 @@
+---
+description: Enforce human-like writing and avoid robotic AI prose in markdown, docs, and summaries
+globs: **/*.md, **/*.txt, docs/**
+---
+
+# Human Writing Style Rules
+
+When drafting documentation, changelogs, READMEs, blogs, or descriptions:
+
+- **Direct Phrasing:** Never use negative parallelism (`It's not X, it's Y`) or rhetorical question-and-answers (`The result? Faster code.`).
+- **No Grandiose Claims:** Do not describe features with hyperbolic phrases like *"revolutionizing"* or *"paradigm shift"*.
+- **Banned Words:** Permanently avoid `delve`, `tapestry`, `landscape`, `testament`, `beacon`, `catalyst`, `crucial`, `imperative`, `unleash`.
+- **No Filler Transitions:** Avoid `It's worth noting that`, `Importantly,`, `Notably,`.
+- **Formatting:** Write proper multi-sentence paragraphs instead of staccato 1-line paragraphs. Do not use emojis in technical prose.
