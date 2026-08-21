@@ -90,6 +90,12 @@ Choose your platform:
 
 ---
 
+## 🙌 Credits & Inspiration
+
+This skill and directive set was inspired by [this post on Instagram](https://www.instagram.com/p/DV-LpIJlOzo/?img_index=1). Huge thanks to the original creator for articulating these core writing constraints!
+
+---
+
 ## 🤝 Contributing
 
 Contributions, additional banned patterns, and platform adapters are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
@@ -97,3 +103,4 @@ Contributions, additional banned patterns, and platform adapters are welcome! Se
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
+

@@ -73,3 +73,6 @@ Are my paragraphs actual paragraphs, or just chopped-up fragments for low-attent
 Have I used the words tapestry or landscape?
 
 Did I include any emojis? (If yes, remove them).
+
+---
+*Inspired by [this Instagram post](https://www.instagram.com/p/DV-LpIJlOzo/?img_index=1).*
